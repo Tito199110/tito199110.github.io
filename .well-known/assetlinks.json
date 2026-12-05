@@ -1,8 +1,8 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.tito199110.twa",
-        "sha256_cert_fingerprints": ["5A:77:70:4C:59:87:2E:A4:CA:02:D9:02:62:16:10:34:4A:B3:55:E1:32:2C:0D:F4:F1:78:89:B9:99:5F:A3:2F"]
-      }
-    }
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.tito199110.twa",
+    "sha256_cert_fingerprints": ["5A:77:70:4C:59:87:2E:A4:CA:02:D9:02:62:16:10:34:4A:B3:55:E1:32:2C:0D:F4:F1:78:89:B9:99:5F:A3:2F"]
+  }
+}]
